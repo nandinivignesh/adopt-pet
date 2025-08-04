@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<style>
+  .banner{
+    background-image: url(images/Dog/1.jpg);
+    height: 500px;
+    background-repeat:no-repeat;
+    background-size: cover;
+  }
+  .head2{
+    background-image: linear-gradient(red,blue);
+    height: 100px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .petbox1{
+    background-image: -webkit-repeating-linear-gradient(gray,black);
+  }
+</style>
+<body>
+   <nav class="navbar1">
+    <div class="navimage">
+        <img src="images/2.gif" width="70px" height="70px">
+        <!-- <h1>Buffy Pets</h1> --><img src="images/text (1).gif" height="30px" id="buffy">
+    </div>
+    <button class="search">
+        <h5>Search</h5>
+        <i class='bx bx-search'></i>
+    </button>
+    <div class="navicon">
+        <i class='bx bx-location-plus'></i>
+        <i class='bx bx-user'></i>
+        <i class='bx bx-cart'></i>
+    </div>
+   </nav>
+<div class="navbar">
+  <a href="#home">Home</a>
+  <!-- <a href="#news">News</a> -->
+  <div class="dropdown">
+  <button class="dropbtn" onclick="myFunction()">Dogs
+    <!-- <i class="fa fa-caret-down"></i> -->
+     <i class='bx bxs-down-arrow'></i>
+  </button>
+  <div class="dropdown-content" id="myDropdown">
+    <!-- <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a> -->
+    <div class="food">
+        <div class="foodinside">
+            <h6>Food</h6>
+            <p>Dry Food</p>
+            <p>Wet Food</p>
+            <p>Prescribed Food</p>
+        </div>
+        <div class="foodinside">
+            <h6>Treats</h6>
+            <p>Biscuits</p>
+            <p>Dental Treats</p>
+            <p>Calicum Chew</p>
+            <p>Chicken Treat</p>
+        </div>
+        <div class="foodinside">
+            <h6>clothing</h6>
+            <p>Coat</p>
+            <p>Jacket</p>
+            <p>T shirt</p>
+            <p>Shirt</p>
+        </div>
+        <div class="foodinside">
+            <h6>Groom</h6>
+            <p>Shampoos</p>
+            <p>Wipes</p>
+            <p>Gromming Tool</p>
+        </div>
+    </div>
+  </div>
+  </div>
+  <div class="dropdown">
+  <button class="dropbtn" onclick="myFunction()">Cats
+    <!-- <i class="fa fa-caret-down"></i> -->
+     <i class='bx bxs-down-arrow'></i>
+  </button>
+  <div class="dropdown-content" id="myDropdown">
+    <!-- <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a> -->
+    <div class="food">
+        <div class="foodinside">
+            <h6>Food</h6>
+            <p>Dry Food</p>
+            <p>Wet Food</p>
+            <p>Prescribed Food</p>
+        </div>
+        <div class="foodinside">
+            <h6>Treats</h6>
+            <p>Biscuits</p>
+            <p>Dental Treats</p>
+            <p>Calicum Chew</p>
+            <p>Chicken Treat</p>
+        </div>
+        <div class="foodinside">
+            <h6>clothing</h6>
+            <p>Coat</p>
+            <p>Jacket</p>
+            <p>T shirt</p>
+            <p>Shirt</p>
+        </div>
+        <div class="foodinside">
+            <h6>Groom</h6>
+            <p>Shampoos</p>
+            <p>Wipes</p>
+            <p>Gromming Tool</p>
+        </div>
+    </div>
+  </div>
+  </div> 
+
+  <div class="dropdown1">
+  <button class="dropbtn1" onclick="myFunction1()">Small Pets
+    <!-- <i class="fa fa-caret-down"></i> -->
+     <i class='bx bxs-down-arrow'></i>
+  </button>
+  <div class="dropdown-content1" id="myDropdown1">
+    <!-- <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a> -->
+    <div class="food">
+        <div class="foodinside">
+            <h6>Food</h6>
+            <!-- <p>Dry Food</p>
+            <p>Wet Food</p> -->
+            <p>Pellets And Hay</p>
+        </div>
+        <div class="foodinside">
+            <h6>Small Pet Health</h6>
+            <p>Supplements</p>
+            <!-- <p>Dental Treats</p>
+            <p>Calicum Chew</p>
+            <p>Chicken Treat</p> -->
+        </div>
+        <!-- <div class="foodinside">
+            <h6>clothing</h6>
+            <p>Coat</p>
+            <p>Jacket</p>
+            <p>T shirt</p>
+            <p>Shirt</p>
+        </div>
+        <div class="foodinside">
+            <h6>Groom</h6>
+            <p>Shampoos</p>
+            <p>Wipes</p>
+            <p>Gromming Tool</p>
+        </div> -->
+    </div>
+  </div>
+  </div>
+  <div class="dropdown2">
+  <button class="dropbtn2" onclick="myFunction2()">Birds
+    <!-- <i class="fa fa-caret-down"></i> -->
+     <i class='bx bxs-down-arrow'></i>
+  </button>
+  <div class="dropdown-content2" id="myDropdown2">
+    <!-- <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a> -->
+    <div class="food">
+        <div class="foodinside">
+            <h6>Food</h6>
+            <!-- <p>Dry Food</p>
+            <p>Wet Food</p> -->
+            <p>Seed Mix</p>
+        </div>
+        <div class="foodinside">
+            <h6>Bird Health</h6>
+            <p>Supplements</p>
+            <!-- <p>Dental Treats</p>
+            <p>Calicum Chew</p>
+            <p>Chicken Treat</p> -->
+        </div>
+        <!-- <div class="foodinside">
+            <h6>clothing</h6>
+            <p>Coat</p>
+            <p>Jacket</p>
+            <p>T shirt</p>
+            <p>Shirt</p>
+        </div>
+        <div class="foodinside">
+            <h6>Groom</h6>
+            <p>Shampoos</p>
+            <p>Wipes</p>
+            <p>Gromming Tool</p>
+        </div> -->
+    </div>
+  </div>
+  </div> 
+
+<div class="dropdown3">
+  <button class="dropbtn3" onclick="myFunction3()">Gromming
+    <!-- <i class="fa fa-caret-down"></i> -->
+     <i class='bx bxs-down-arrow'></i>
+  </button>
+  <div class="dropdown-content3" id="myDropdown3">
+    <!-- <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a> -->
+    <div class="food">
+        <div class="foodinside">
+            <h6>Gromming</h6>
+            <p>Shampoo And Conditioner</p>
+            <p>Skin And Coat Care</p>
+            <p>Wipes</p>
+            <p>Grooming Tools</p>
+            <p>Perfume</p>
+        </div>
+        
+    </div>
+  </div>
+  </div>
+  <div class="dropdown4">
+  <button class="dropbtn4" onclick="myFunction4()">Vets
+    <!-- <i class="fa fa-caret-down"></i> -->
+     <i class='bx bxs-down-arrow'></i>
+  </button>
+  <div class="dropdown-content4" id="myDropdown4">
+    <!-- <a href="#">Link 1</a>
+    <a href="#">Link 2</a>
+    <a href="#">Link 3</a> -->
+    <!-- <div class="food">
+        <div class="foodinside">
+            <h6>Gromming</h6>
+            <p>Shampoo And Conditioner</p>
+            <p>Skin And Coat Care</p>
+            <p>Wipes</p>
+            <p>Grooming Tools</p>
+            <p>Perfume</p>
+        </div>
+        
+    </div> -->
+    <div class="vet">
+      <div class="vetinside">
+        <p>Vet Consultation</p>
+        <i class='bx bxs-dog'></i>
+      </div>
+      <div class="vetinside">
+        <p>Vet Services</p>
+        <i class='bx bxs-dog'></i>
+      </div>
+      <div class="vetinside">
+        <p>E Pharmacy</p>
+        <i class='bx bx-shield-plus'></i>
+      </div>
+    </div>
+  </div>
+  </div>
+   <a href="#news">Contact Us</a>
+</div>
+
+
+<script>
+/* When the user clicks on the button, 
+toggle between hiding and showing the dropdown content */
+function myFunction() {
+  document.getElementById("myDropdown").classList.toggle("show");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(e) {
+  if (!e.target.matches('.dropbtn')) {
+  var myDropdown = document.getElementById("myDropdown");
+    if (myDropdown.classList.contains('show')) {
+      myDropdown.classList.remove('show');
+    }
+  }
+}
+
+
+function myFunction1() {
+  document.getElementById("myDropdown1").classList.toggle("show1");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(e) {
+  if (!e.target.matches('.dropbtn1')) {
+  var myDropdown = document.getElementById("myDropdown1");
+    if (myDropdown.classList.contains('show1')) {
+      myDropdown.classList.remove('show1');
+    }
+  }
+}
+
+function myFunction2() {
+  document.getElementById("myDropdown2").classList.toggle("show2");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(e) {
+  if (!e.target.matches('.dropbtn2')) {
+  var myDropdown = document.getElementById("myDropdown2");
+    if (myDropdown.classList.contains('show2')) {
+      myDropdown.classList.remove('show2');
+    }
+  }
+}
+function myFunction3() {
+  document.getElementById("myDropdown3").classList.toggle("show3");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(e) {
+  if (!e.target.matches('.dropbtn3')) {
+  var myDropdown = document.getElementById("myDropdown3");
+    if (myDropdown.classList.contains('show3')) {
+      myDropdown.classList.remove('show3');
+    }
+  }
+}
+function myFunction4() {
+  document.getElementById("myDropdown4").classList.toggle("show4");
+}
+
+// Close the dropdown if the user clicks outside of it
+window.onclick = function(e) {
+  if (!e.target.matches('.dropbtn4')) {
+  var myDropdown = document.getElementById("myDropdown4");
+    if (myDropdown.classList.contains('show4')) {
+      myDropdown.classList.remove('show4');
+    }
+  }
+}
+</script>
+
+<div class="banner">
+<h2>50% OFF</h2>
+
+</div>
+<div class="animals">
+  <div class="dog"><a href="dog.html">
+    <img src="images/Dog/71YvB1o9zPL.jpg"  id="circle">
+    <h5>Dog</h5></a>
+  </div>
+  <div class="dog"><a href="cat.html">
+    <img src="images/Cat/1.jpg"  id="circle">
+    <h5>Cat</h5></a>
+  </div>
+  <div class="dog"><a href="bird.html">
+    <img src="images/Birds/images.jpg"  id="circle">
+    <h5>Bird</h5></a>
+  </div>
+  <div class="dog"><a href="rabbit.html">
+    <img src="images/Small/15.jpg"  id="circle">
+    <h5>Rabbit</h5></a>
+  </div>
+  <div class="dog"><a href="vets.html">
+    <img src="images/Vet/1.jpg"  id="circle">
+    <h5>Vets</h5></a>
+  </div>
+  <div class="dog"><a href="groom.html">
+    <img src="images/Groom/4.jpg"  id="circle">
+    <h5>Groom</h5></a>
+  </div>
+</div>
+<div class="head">
+  <h4>Complete Care for Your Dog</h4>
+</div>
+<section class="section1">
+  <div class="dogfood">
+  <button class="offbutton">20% OFF</button>
+  <img src="images/Dog/27.jpg" width="100px" height="200px" id="treat">
+  <button class="foodbutton">Dog Food</button>
+  </div>
+   <div class="dogfood">
+  <button class="offbutton">40% OFF</button>
+  <img src="images/Dog/33.jpg" width="100px"  height="200px" id="treat">
+  <button class="foodbutton">Dog Treat</button>
+  </div>
+   <div class="dogfood">
+  <button class="offbutton">30% OFF</button>
+  <img src="images/Cat/10.jpg" width="100px" height="200px" id="toy">
+  <button class="foodbutton">Dog Toy</button>
+  </div>
+   <div class="dogfood">
+  <button class="offbutton">10% OFF</button>
+  <img src="images/Vet/4.jpg" width="100px" height="200px" id="treat">
+  <button class="foodbutton">Shampoo</button>
+  </div>
+</section>
+<div class="head">
+  <h4>Toys,Treats ,Feline Favorites</h4>
+</div>
+<section class="section1">
+  <div class="dogfood">
+  <button class="offbutton">20% OFF</button>
+  <img src="images/Cat/3.jpg" width="100px" height="200px" id="treat">
+  <button class="foodbutton">Cat Food</button>
+  </div>
+   <div class="dogfood">
+  <button class="offbutton">20% OFF</button>
+  <img src="images/Cat/2.jpg" width="130px"  height="200px"id="treats">
+  <button class="foodbutton">Dog Treat</button>
+  </div>
+   <div class="dogfood">
+  <button class="offbutton">20% OFF</button>
+  <img src="images/Cat/9.jpg" width="130px" height="200px" id="treats">
+  <button class="foodbutton">Dog Toy</button>
+  </div>
+   <div class="dogfood">
+  <button class="offbutton">10% OFF</button>
+  <img src="images/Cat/6.jpg" width="130px" height="200px" id="treats">
+  <button class="foodbutton">Shampoo</button>
+  </div>
+</section>
+<div class="head">
+  <h4>Shop Our Top Selling Favourites</h4>
+</div>
+<section class="section2">
+  <div class="box1">
+    <img src="images/Cat/11.jpg" width="100px">
+    <span class="star">
+      <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+      <p>4.5</p>
+    </span>
+  <p>Pet Toy</p>
+    <h4>Rs 850</h4>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="box1">
+    <img src="images/Dog/5.jpg" width="100px">
+    <span class="star">
+      <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+      <p>4.5</p>
+    </span>
+  <p>Dog Hoodle</p>
+    <h4>Rs 850</h4>
+    <button>Add to Cart</button>
+  </div>
+  <div class="box1">
+    <img src="images/Dog/21.jpg" width="100px">
+    <span class="star">
+      <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+      <p>4.5</p>
+    </span>
+  <p>Pet sofa</p>
+    <h4>Rs 900</h4>
+    <button>Add to Cart</button>
+  </div>
+</section>
+<section class="section2">
+  <div class="box1">
+    <img src="images/Small/5.jpg" width="100px">
+    <span class="star">
+      <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+      <p>4.5</p>
+    </span>
+  <p>Sherwood</p>
+    <h4>Rs 850</h4>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="box1">
+    <img src="images/Groom/2.jpg" width="100px">
+    <span class="star">
+      <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+      <p>4.0</p>
+    </span>
+  <p>Grooming pack</p>
+    <h4>Rs 850</h4>
+    <button>Add to Cart</button>
+  </div>
+  <div class="box1">
+    <img src="images/Dog/17.jpg" width="100px">
+    <span class="star">
+      <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+      <p>4.5</p>
+    </span>
+  <p>Dog leash</p>
+    <h4>Rs 850</h4>
+    <button>Add to Cart</button>
+  </div>
+</section>
+<div class="head2">
+<img src="images/1.gif">
+<h1>Free Vaccination For New Born Pets</h1>
+<img src="images/1.gif">
+</div>
+<div class="head">
+  <h4>Want To add New Member To your Family</h4>
+</div>
+<div class="head3">
+
+    <input type="checkbox" id="switch" class="checkbox">
+    <button onclick="toggleContent()" class="toggle">
+      
+         <label for="switch" id="inside">
+        <span id="dogButton">Dog</span>
+        <span id="catButton">Cat</span>
+      </label>
+
+    </button></div>
+    <script>
+      function toggleContent() {
+      const content1 = document.getElementById('content1');
+      const content2 = document.getElementById('content2');
+
+      if (content1.style.display === 'none') {
+        content1.style.display = 'block';
+        content2.style.display = 'none';
+        content1.style.display="flex";
+        content1.style.justifyContent="centre";
+content1.style.flexWrap="wrap";
+ content1.style.gap="250px";
+  content1.style.marginLeft="210px"
+      } else {
+        content1.style.display = 'none';
+        content2.style.display = 'block';
+        content2.style.display="flex"
+ content2.style.gap="250px";
+  content2.style.marginLeft="210px"
+ content2.style.flexWrap="wrap";
+      }
+    }
+    </script>
+    
+        <div id="content1">
+          <div class="box2">
+           <img src="images/Cat/d3.jpg" width="150px">
+           <h4>Coffe Brown</h4>
+           <h4>8 month Kitty</h4>
+           <p>Rs.6,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Cat/d4.jpg" width="150px">
+           <h4>Milky White</h4>
+           <h4>6 month kitty</h4>
+           <p>Rs.12,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Cat/d5.jpg" width="150px">
+           <h4>Mix of Brown And</h4>
+           <h4>White 2 Month Kitty</h4>
+           <p>Rs.16,000</p>
+           <button>Adopt Me</button>
+          </div>
+          <div class="box2">
+           <img src="images/Cat/d9.jpg" width="150px">
+           <h4>Presian Gray</h4>
+           <h4>2 year cat</h4>
+           <p>Rs.10,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Cat/d8.jpg" width="150px">
+           <h4>full Black persian</h4>
+           <h4>3 year cat</h4>
+           <p>Rs.11,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Cat/d12.jpg" width="150px">
+           <h4>Milky Brown</h4>
+           <h4>Persian 2 year cat</h4>
+           <p>Rs.12,000</p>
+           <button>Adopt Me</button>
+          </div>
+        </div>
+
+        <div id="content2" style="display: none;">
+          <div class="box2">
+           <img src="images/Cat/10.jpg" width="150px">
+           <h4>1 Month Labrador</h4>
+           <h4>Dog</h4>
+           <p>Rs.16,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Dog/5.jpg" width="150px">
+           <h4>1 Month Labrador</h4>
+           <h4>Dog</h4>
+           <p>Rs.16,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Dog/5.jpg" width="150px">
+           <h4>1 Month Labrador</h4>
+           <h4>Dog</h4>
+           <p>Rs.16,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Cat/10.jpg" width="150px">
+           <h4>1 Month Labrador</h4>
+           <h4>Dog</h4>
+           <p>Rs.16,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Dog/5.jpg" width="150px">
+           <h4>1 Month Labrador</h4>
+           <h4>Dog</h4>
+           <p>Rs.16,000</p>
+           <button>Adopt Me</button>
+          </div>
+           <div class="box2">
+           <img src="images/Dog/5.jpg" width="150px">
+           <h4>1 Month Labrador</h4>
+           <h4>Dog</h4>
+           <p>Rs.16,000</p>
+           <button>Adopt Me</button>
+          </div>
+        </div>
+        
+     <div class="google">
+      <div class="google1">
+        <h2>Google Reviews</h2>
+        <span>4.8 
+         <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+          <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+           <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+            <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+             <i class='bx bxs-star' style='color:#e7d10f'  ></i></span>
+      </div>
+      <div class="google2">
+        <button>Review Us On Google</button>
+      </div>
+     </div>
+     <div class="card">
+      <div class="card1">
+      <span>
+         <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+          <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+           <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+            <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+             <i class='bx bxs-star' style='color:#e7d10f'  ></i></span>
+             <h4>Its Very Good</h4>
+             <img src="images/Vet/1.jpg" width="100px" id="top">
+             <h5>Salima</h5>
+             <p>1 Day Ago</p>
+      </div>
+      <div class="card1">
+<span>
+         <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+          <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+           <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+            <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+             <i class='bx bxs-star' style='color:#e7d10f'  ></i></span>
+             <h4>The Range of</h4>
+             <h4>Pet Product Are</h4>
+             <h4>Incredible</h4>
+             <img src="images/Vet/1.jpg" width="100px">
+             <h5>john</h5>
+             <p>4 Day Ago</p>
+      </div>
+      <div class="card1">
+        <span>
+         <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+          <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+           <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+            <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+             <i class='bx bxs-star' style='color:#e7d10f'  ></i></span>
+             <h4>I Had Amazing</h4>
+             <h4>Experience with</h4>
+             <h4>Buffy Pets</h4>
+             <img src="images/Vet/1.jpg" width="100px">
+             <h5>John</h5>
+             <p>4 Day Ago</p>
+      </div>
+      <div class="card1">
+        <span>
+         <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+          <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+           <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+            <i class='bx bxs-star' style='color:#e7d10f'  ></i>
+             <i class='bx bxs-star' style='color:#e7d10f'  ></i></span>
+             <h4>Reasonable</h4>
+             <h4>Price And Good</h4>
+             <h4>Products</h4>
+             <img src="images/Vet/1.jpg" width="100px">
+             <h5>John</h5>
+             <p>4 Day Ago</p>
+      </div>
+     </div>
+     <div class="head">
+      <h4>Health Tips by Experts</h4>
+     </div>
+     <div class="medicine">
+      <div class="under">
+     <div class="petbox">
+      <div class="petbox1">
+         <h4>Understanding</h4>
+         <h4>Castration</h4>
+         <h4>in pets</h4>
+      </div>
+      <img src="images/Dog/35.jpg" width="200px" height="200px"></div>
+      <h4>Understanding Castration in Pets</h4>
+      </div>
+      <div class="under">
+     <div class="petbox">
+      <div class="petbox1">
+         <h4>Multivitamins</h4>
+         <h4>for</h4>
+         <h4>pets</h4>
+      </div>
+      <img src="images/Dog/36.jpg" width="200px" height="200px"></div>
+      <h4>Multivitamins For Pets</h4>
+      </div>
+     </div>
+  <div class="head">
+    <button>View more</button>
+  </div>
+  <div class="head">
+    <h4>Explore Our Communities</h4>
+  </div>
+  <div class="read">
+    <div class="read1">
+      <img src="images/text.gif" width="80px" height="50px">
+      <div class="readpara">
+        <p>Building information</p>
+        <p>& Communication of</p>
+        <p>Pet Parents & animal</p>
+        <p>Lovers Passionate</p>
+        <h5>Read More</h5>
+      </div>
+    </div>
+    <div class="read1">
+      <img src="images/Dog/37.jpg" width="80px" height="50px">
+      <div class="readpara">
+        <p>Family Beagan is your</p>
+        <p>safe haven for all pet</p>
+        <p>information dissucition</p>
+        <p>and content....</p>
+        <h5>Read More</h5>
+      </div>
+    </div>
+  </div>
+  <section class="section3">
+    
+    <ol>
+      <h4>FAQs</h4>
+      <li>Can I find all the pet supplies I need at Buffy pet Shop near me?</li>
+      <p>yes,just search with a pet shop near me to locate Buffy and look for your preferred pet products.</p>
+      <p>We offer a complete range of pet supplies,including pet food ,pet toys,pet beds,pet accessories,and pet gromming supplies</p>
+      <li>What services are available at the buffy pet store near me?</li>
+      <p>Buffy pet stores provide expert vet Consultation,professional pet grooming,access to our pet pharmarcy and personalized advice on pet products,and nutrition for your furry friends</p>
+      <li>How can I ensure I'm buying the best pet food online at Buffy Pets?</li>
+      <p>Buffy's online pet store features top brands like pedigree,Royal Canin,Whiskars and Sheba ,helping you choose high-quality,nutritious pet food online based on your pet's needs</p>
+      <li>Are there any benefits to visiting a Buffy pet shop in person?</li>
+      <p>Yes,visiting our pets store lets you explore products firsthand,attend in-store events,get experts advice ,and access sevices like vet Consultations and pet spa treatments</p>
+      <li>How do I find the nearest Buffy pet store to me?</li>
+      <p>you can locate the nearest  Buffy pet store easily by using our store locator on buffy website or contacting support</p>
+      
+    </ol>
+  </section>
+  <footer class="footer">
+    <div class="footerinside">
+      <div class="footer1">
+        <ul>
+          <h4>Quick Links</h4>
+          <li>Contact Us</li>
+          <li>FAQs</li>
+          <li>privacy policy</li>
+          <li>Track your order</li>
+        </ul>
+      </div>
+      <div class="footer1">
+        <ul>
+          <h4>Services</h4>
+          <li>Pet Gromming</li>
+          <li>Vet Consultaion</li>
+          <li>Contact Us</li>
+          
+        </ul>
+      </div>
+      <div class="footer1">
+        <ul>
+          <h4>Explore</h4>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html">Happy Pets</a></li>
+  
+        </ul>
+      </div>
+      <div class="footer1">
+        <h4>Get in Touch for offers</h4>
+        <div class="email">
+        <input type="email" placeholder="Enter Your Email id">
+        <button>Submit</button></div>
+        <h3>Reach us:support@buffy.com</h3>
+
+        <p>join our zigly community and be the </p>
+        <p>first to know about exciting upstairs</p>
+        <p>services and expert advice on caring</p>
+        <p>for your funny friends</p>
+      </div>
+    </div>
+    <div class="connect">
+    <div class="shipping">
+      <i class='bx bxs-truck'></i>
+      <div class="free">
+        <h5>Free Shipping</h5>
+        <p>on order of above</p>
+        <p>700</p></div>
+        <i class='bx bxs-truck'></i>
+        <div class="free">
+          <p>Easy Return</p>
+          <p>Policy</p>
+        </div>
+      </div>
+      <div class="us">
+      <h4>Connect with Us</h4>
+      <i class='bx bxl-facebook-circle' style='color:#1649d7'  ></i>
+   <i class='bx bxl-youtube' style='color:#e70c2b'  ></i>
+   <i class='bx bxl-instagram' style='color:#ee08bb'  ></i>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
